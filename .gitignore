@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+data/
+models/
+
+.DS_Store
+
+.ipynb_checkpoints/
+
+temp_prediction_spectrogram.png

@@ -1,0 +1,14 @@
+                                  precision    recall  f1-score   support
+
+                     Sperm_Whale       0.80      0.21      0.33        19
+                  Humpback_Whale       1.00      0.89      0.94       104
+Short-Finned_Pacific_Pilot_Whale       0.96      0.99      0.98       484
+              Fin__Finback_Whale       1.00      1.00      1.00        59
+                 Frasers_Dolphin       1.00      0.86      0.92        14
+                   Bowhead_Whale       0.83      0.40      0.54        25
+         Long-Finned_Pilot_Whale       0.95      0.95      0.95        39
+                    Bearded_Seal       0.45      1.00      0.62        20
+
+                        accuracy                           0.94       764
+                       macro avg       0.87      0.79      0.79       764
+                    weighted avg       0.95      0.94      0.93       764
