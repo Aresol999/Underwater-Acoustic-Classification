@@ -301,7 +301,7 @@ Through this project I learned:
 Clone the repository
 
 ```bash
-git clone https://github.com/<your_username>/UnderwaterML.git
+git clone https://github.com/Aresol999/Underwater-Acoustic-Classification.git
 ```
 
 Install dependencies
